@@ -20,7 +20,7 @@ RUN wget -O exiftool.tar.gz "https://exiftool.org/Image-ExifTool-${EXIFTOOL_VERS
   make && \
   make test && \
   make install && \
-  cd .. \
+  cd .. && \
   rm exiftool.tar.gz
 
 # Fix "detected dubious ownership" issue:
