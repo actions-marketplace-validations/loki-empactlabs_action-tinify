@@ -1,5 +1,5 @@
 name: 'Tinify Image Action (Fork Version)'
-description: 'Compress and resize images with the Tinify API'
+description: 'Compress images with the Tinify API'
 author: 'loki-empactlabs'
 inputs:
   api_key:
